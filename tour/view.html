@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sortify pixel tour</title>
+  <link rel="icon" href="final/sortify-venn-32.svg">
+  <link rel="stylesheet" href="tour.css">
+</head>
+<body class="viewer">
+  <nav class="bar">
+    <a href="./">Index</a>
+    <button id="prev" type="button" aria-label="Previous version">&larr;</button>
+    <span class="tile" aria-hidden="true"></span>
+    <span class="title" id="name"></span>
+    <button id="next" type="button" aria-label="Next version">&rarr;</button>
+    <span class="meta" id="meta"></span>
+  </nav>
+  <iframe class="frame" id="frame" title="Sortify version"></iframe>
+  <script>
+    fetch('tour.json').then((r) => r.json()).then((tour) => {
+      const list = tour.checkpoints
+      const frame = document.getElementById('frame')
+      let i = 0
+      function show() {
+        const found = list.findIndex((c) => '#' + c.id === location.hash)
+        i = found < 0 ? 0 : found
+        const c = list[i]
+        document.title = `${c.name} · ${tour.title}`
+        document.getElementById('name').textContent = c.name
+        document.getElementById('meta').textContent = `${i + 1} of ${list.length} · ${c.date} · ${c.commit}`
+        frame.src = `${c.id}/index.html${c.start || ''}`
+      }
+      const go = (step) => { location.hash = list[(i + step + list.length) % list.length].id }
+      document.getElementById('prev').onclick = () => go(-1)
+      document.getElementById('next').onclick = () => go(1)
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowLeft') go(-1)
+        if (e.key === 'ArrowRight') go(1)
+        if (e.key === 'Escape') location.href = './'
+      })
+      window.addEventListener('hashchange', show)
+      show()
+    })
+  </script>
+</body>
+</html>

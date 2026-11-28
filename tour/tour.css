@@ -1,0 +1,53 @@
+/* One cell is 28px with 2px rules, as in the pixel builds. Square corners, one neutral accent. */
+:root {
+  --cell: 28px;
+  --rule: 2px;
+  --bg: #111111;
+  --fg: #e6e6e6;
+  --muted: #8a8a8a;
+  --line: #262626;
+  --accent: #eeeeee;
+  --tile: #2e2e2e;
+  --sans: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, monospace;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.5 var(--sans); }
+a { color: inherit; }
+:focus-visible { outline: var(--rule) solid var(--accent); outline-offset: var(--rule); }
+
+/* Index */
+.index { max-width: calc(var(--cell) * 24); margin: 0 auto; padding: calc(var(--cell) * 3) var(--cell) calc(var(--cell) * 4); }
+.index h1 { margin: 0 0 calc(var(--cell) / 2); font-size: 22px; font-weight: 600; letter-spacing: -0.01em; }
+.index .intro { margin: 0 0 calc(var(--cell) * 2); color: var(--muted); max-width: 52ch; }
+.list { list-style: none; margin: 0; padding: 0; border-top: var(--rule) solid var(--line); }
+.list li { border-bottom: var(--rule) solid var(--line); }
+.row {
+  display: grid; grid-template-columns: var(--cell) 1fr auto; gap: 0 var(--cell);
+  align-items: baseline; padding: var(--cell) 0; text-decoration: none;
+}
+.tile { width: 14px; height: 14px; background: var(--tile); align-self: center; }
+.row:hover .tile, .row:focus-visible .tile { background: var(--accent); }
+.name { font-weight: 600; }
+.note { grid-column: 2; color: var(--muted); font-size: 14px; }
+.meta { font: 12px var(--mono); color: var(--muted); text-align: right; white-space: nowrap; }
+.foot { margin-top: calc(var(--cell) * 2); color: var(--muted); font-size: 13px; max-width: 60ch; }
+
+/* Viewer */
+.viewer { height: 100vh; display: flex; flex-direction: column; overflow: hidden; }
+.bar {
+  height: calc(var(--cell) + var(--rule) * 4); flex: none; display: flex; align-items: center; gap: var(--cell);
+  padding: 0 var(--cell); border-bottom: var(--rule) solid var(--line); font-size: 14px;
+}
+.bar a, .bar button { color: var(--muted); text-decoration: none; background: none; border: 0; font: inherit; cursor: pointer; padding: 0; }
+.bar a:hover, .bar button:hover { color: var(--fg); }
+.bar .title { color: var(--fg); font-weight: 600; }
+.bar .meta { margin-left: auto; }
+.bar .tile { background: var(--accent); }
+.frame { flex: 1; border: 0; width: 100%; background: var(--bg); }
+@media (max-width: 560px) {
+  .row { grid-template-columns: var(--cell) 1fr; }
+  .meta { grid-column: 2; text-align: left; }
+  .bar .meta { display: none; }
+}
