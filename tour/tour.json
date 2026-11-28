@@ -1,24 +1,86 @@
 {
   "title": "Sortify pixel tour",
-  "intro": "Nine checkpoints from the pixel prototypes, September 25 to October 2, 2026. Each opens with Jay's own library.",
+  "intro": "Ten checkpoints from the pixel prototypes, September 25 to November 28, 2026. Each opens with Jay's own library.",
   "checkpoints": [
-    { "id": "conway", "commit": "54a841b", "name": "Conway", "date": "Sep 26", "start": "#/about",
-      "note": "The first pixel About page, over a Game of Life background." },
-    { "id": "shimmer", "commit": "93e3c02", "name": "Shimmer", "date": "Sep 26", "start": "#/about",
-      "note": "Drifting pixel Venn diagrams replace Conway. Cluster map, overlap bars and doubles." },
-    { "id": "grid", "commit": "3a38561", "name": "One grid", "date": "Sep 26", "start": "#/dashboard",
-      "note": "The whole site on one 28px grid, with the Spectrum accent and pixel dashboard charts." },
-    { "id": "pulse", "commit": "2468130", "name": "Pulse", "date": "Sep 28", "start": "#/about",
-      "note": "The background beats to a BPM set in Appearance. The first Sizes page, one pixel per track." },
-    { "id": "tiles", "commit": "f3beb49", "name": "Tiles", "date": "Sep 25", "start": "#/dashboard",
-      "note": "Square accent tiles for playlist cells, with a minimap of the whole workspace." },
-    { "id": "columns", "commit": "f407e2c", "name": "Colored columns", "date": "Sep 30", "start": "#/dashboard",
-      "note": "Each playlist column takes its own color. Drag columns, collapse all, select several." },
-    { "id": "macro", "commit": "4572166", "name": "Macro view and Venn", "date": "Oct 1", "start": "#/macro",
-      "note": "The library at one pixel per track, as Columns, Squares or Rows. Organic Venn blobs." },
-    { "id": "metallic", "commit": "790c771", "name": "Metallic", "date": "Oct 1", "start": "#/about",
-      "note": "A silver accent, with a band of light rolling across the accent pixels." },
-    { "id": "final", "commit": "d9ca546", "name": "Final pixel site", "date": "Oct 2", "start": "#/about",
-      "note": "Everything above, plus a lifted hover row and play from the row number." }
+    {
+      "id": "conway",
+      "commit": "54a841b",
+      "name": "Conway",
+      "date": "Sep 26",
+      "start": "#/about",
+      "note": "The first pixel About page, over a Game of Life background."
+    },
+    {
+      "id": "shimmer",
+      "commit": "93e3c02",
+      "name": "Shimmer",
+      "date": "Sep 26",
+      "start": "#/about",
+      "note": "Drifting pixel Venn diagrams replace Conway. Cluster map, overlap bars and doubles."
+    },
+    {
+      "id": "grid",
+      "commit": "3a38561",
+      "name": "One grid",
+      "date": "Sep 26",
+      "start": "#/dashboard",
+      "note": "The whole site on one 28px grid, with the Spectrum accent and pixel dashboard charts."
+    },
+    {
+      "id": "pulse",
+      "commit": "2468130",
+      "name": "Pulse",
+      "date": "Sep 28",
+      "start": "#/about",
+      "note": "The background beats to a BPM set in Appearance. The first Sizes page, one pixel per track."
+    },
+    {
+      "id": "tiles",
+      "commit": "f3beb49",
+      "name": "Tiles",
+      "date": "Sep 25",
+      "start": "#/dashboard",
+      "note": "Square accent tiles for playlist cells, with a minimap of the whole workspace."
+    },
+    {
+      "id": "columns",
+      "commit": "f407e2c",
+      "name": "Colored columns",
+      "date": "Sep 30",
+      "start": "#/dashboard",
+      "note": "Each playlist column takes its own color. Drag columns, collapse all, select several."
+    },
+    {
+      "id": "macro",
+      "commit": "4572166",
+      "name": "Macro view and Venn",
+      "date": "Oct 1",
+      "start": "#/macro",
+      "note": "The library at one pixel per track, as Columns, Squares or Rows. Organic Venn blobs."
+    },
+    {
+      "id": "metallic",
+      "commit": "790c771",
+      "name": "Metallic",
+      "date": "Oct 1",
+      "start": "#/about",
+      "note": "A silver accent, with a band of light rolling across the accent pixels."
+    },
+    {
+      "id": "final",
+      "commit": "d9ca546",
+      "name": "Final pixel site",
+      "date": "Oct 2",
+      "start": "#/about",
+      "note": "Everything above, plus a lifted hover row and play from the row number."
+    },
+    {
+      "id": "converge",
+      "commit": "9debf14",
+      "name": "Current head",
+      "date": "Nov 28",
+      "start": "#/dashboard",
+      "note": "The final pixel site plus a History tab, the player strip on the Dashboard, and import through Exportify."
+    }
   ]
 }

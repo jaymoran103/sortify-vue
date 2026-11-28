@@ -1,0 +1,1 @@
+function i(t){if(t===void 0||!Number.isFinite(t)||t<0)return"";const o=Math.round(t/1e3),r=Math.floor(o/3600),n=Math.floor(o%3600/60),a=String(o%60).padStart(2,"0");return r>0?`${r}:${String(n).padStart(2,"0")}:${a}`:`${n}:${a}`}export{i as f};
